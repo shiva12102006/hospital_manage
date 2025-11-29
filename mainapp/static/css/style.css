@@ -1,0 +1,177 @@
+/* Navbar ka ul center karne ke liye */
+.lin ul {
+    margin-left: 700px;
+}
+body{
+    overflow-x: hidden;
+}
+nav{
+    background-color: rgb(32, 227, 237);
+    
+}
+
+/* Navbar links */
+.lin ul li a {
+    border-right: 2px solid white;
+    color: white !important;
+    font-size: 20px;
+}
+.lin ul li a:hover {
+    border:2px solid red;
+    color: white !important;
+    font-size: 20px;
+}
+
+/* Poster section styling */
+.poster1 {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* "ali" galat tha, correct hai align-items */
+    gap: 20px;
+    /* background-image: url('../img/background.jpeg'); */
+    background-repeat: no-repeat;
+   
+background-size: cover; /* Correct property */
+background-position: center;
+}
+.poster {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* "ali" galat tha, correct hai align-items */
+  
+    background-image: url('../img/background.jpeg');
+    background-repeat: no-repeat;
+   
+background-size: cover; /* Correct property */
+background-position: center;
+}
+
+/* Heading ka default color fix */
+h1 {
+    color: black !important; /* Pink color remove kar diya */
+    font-weight: bold;
+}
+
+/* Navbar ka background */
+.bg-primary {
+    background-color: #007bff !important;
+}
+#logo{
+   
+     background: transparent;
+    mix-blend-mode: multiply; 
+}
+
+
+.footer{
+   background:linear-gradient(white, aqua)
+}
+
+.footer ul{
+    list-style: none;
+    font-size: 20px;
+    
+}
+.footer ul li a{
+     text-decoration: none;
+}
+#textcolor{
+    color: rgb(12, 195, 195);
+}
+/* class pasientinfo(models.Model):
+    id = models.AutoField(primary_key=True)
+    name =models.CharField(max_length=100)
+    email = models.EmailField(max_length=100)
+    contactno = models.CharField(max_length=15)
+    subject = models.CharField(max_length=200)
+    message = models.TextField(max_length=200)
+    age=models.CharField(max_length=2)
+    address=models.CharField(max_length=200)
+    enqdate = models.DateTimeField(auto_now_add=True) */
+    .login-card {
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            padding: 40px 30px;
+            width: 400px;
+            max-width: 90%;
+        }
+
+        /* Title */
+        .login-card h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Input Fields */
+        .form-control {
+            height: 50px;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            padding-left: 15px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 6px #007bff66;
+        }
+
+        /* Login Button */
+        .btn-login {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+            height: 50px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-login:hover {
+            background-color: #0056b3;
+            box-shadow: 0 5px 10px rgba(0, 91, 187, 0.3);
+        }
+
+        /* Forgot Password Link */
+        .forgot-link {
+            text-align: right;
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .forgot-link a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .forgot-link a:hover {
+            text-decoration: underline;
+        }
+
+        /* Register Section */
+        .register-section {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .register-section a {
+            color: #007bff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .register-section a:hover {
+            text-decoration: underline;
+        }
+
+        .rgimg{
+            background-image: url('../img/background.jpeg');
+    background-repeat: no-repeat;
+    background-size: fixed;
+        }

@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block main %}
+
+<div class="row">
+    <div class="col-sm-12">
+        <div class="row mx-auto">
+            <div class="col-sm-6 mx-auto rgimg">
+                <h2 class="mx-auto text-center">Patient Register Here</h2>
+                
+                <!-- {% for message in messages %}
+                    <p style="color:green;">{{ message }}</p>
+                {% endfor %} -->
+
+                <form action="" method="post" class="border p-5 shadow-lg rounded shadow">
+                    {% csrf_token %}
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" name="name" placeholder="Enter name" required>
+                        <label>Name</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control" name="email" placeholder="Email" required>
+                        <label>Email</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="number" class="form-control" name="number" placeholder="Contact No" required>
+                        <label>Phone Number</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="number" class="form-control" name="age" placeholder="Age" required>
+                        <label>Age</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="password" class="form-control" name="pwd" placeholder="Password" required>
+                        <label>Password</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="password" class="form-control" name="cpwd" placeholder="conform password" required>
+                        <label> conform Password</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- class register(models.Model):
+
+    name=models.CharField(max_length=100)
+    email = models.EmailField(max_length=100, unique=True)
+    number = models.CharField(max_length=12, unique=True)
+    password = models.CharField(max_length=128)
+    age=models.IntegerField(max_length=12)
+    
+    def __str__(self):
+        return self.name
+     -->
+
+
+
+
+
+
+
+{% endblock %}
